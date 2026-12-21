@@ -45,6 +45,7 @@ class Velmurugan:
             "Apache Airflow",
             "dbt",
             "Pandas"
+            "Microsoft Azure"
         ]
 
         self.databases = [
