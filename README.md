@@ -47,7 +47,7 @@ An end-to-end ELT platform on the Brazilian Olist e-commerce dataset, using Meda
 - Built idempotent ingestion using SHA-256 manifests
 - Cleansed and deduplicated data with PySpark
 
-[**View project →**]([https://github.com/velmurugan27s](https://github.com/velmurugan27s/ecommerce-elt-platform))
+[**View project →**](https://github.com/velmurugan27s/ecommerce-elt-platform)
 
 ### ☁️ Azure Data Engineering Platform &nbsp;🚧 *In Progress*
 `Data Factory` `ADLS Gen2` `Databricks` `PySpark` `Delta Lake` `Synapse`
@@ -60,7 +60,7 @@ flowchart LR
     D -.->|exploring| E[Synapse]
 ```
 
-[**View project →**]([https://github.com/velmurugan27s](https://github.com/velmurugan27s/enterprise-azure-data-engineering-platform))
+[**View project →**](https://github.com/velmurugan27s/enterprise-azure-data-engineering-platform)
 
 ### 🔍 Hybrid RAG Retrieval System
 `Python` `FastAPI` `React` `ChromaDB` `BM25` `Cross-Encoder`
@@ -68,7 +68,7 @@ flowchart LR
 - Combined semantic (ChromaDB) and keyword (BM25) search with cross-encoder reranking
 - Built a FastAPI backend with pytest coverage and a React frontend
 
-[**View project →**]([https://github.com/velmurugan27s](https://github.com/velmurugan27s/RAG-pipeline-with-Hybird-Search))
+[**View project →**](https://github.com/velmurugan27s/RAG-pipeline-with-Hybird-Search)
 
 ## 📊 GitHub Activity
 
