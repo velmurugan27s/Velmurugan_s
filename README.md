@@ -1,228 +1,90 @@
- <div align="center">
+<div align="center">
 
-<img width="100%" src="https://capsule-render.vercel.app/api?type=waving&color=0:0B1020,50:312E81,100:2563EB&height=200&section=header&text=VELMURUGAN%20S&fontSize=48&fontColor=FFFFFF&fontAlignY=36&animation=twinkling&desc=ASPIRING%20DATA%20ENGINEER&descSize=17&descAlignY=60&descColor=BFDBFE" />
+<img width="100%" src="https://capsule-render.vercel.app/api?type=waving&color=0:0B1020,50:312E81,100:2563EB&height=200&section=header&text=Velmurugan%20S&fontSize=48&fontColor=FFFFFF&fontAlignY=36&desc=Aspiring%20Data%20Engineer&descSize=18&descAlignY=58&descColor=BFDBFE" alt="Velmurugan S, Aspiring Data Engineer" />
 
-<h3>Building Reliable Data Pipelines | Engineering Data-Driven Solutions</h3>
+<img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=19&duration=3000&pause=1000&color=60A5FA&center=true&vCenter=true&width=700&lines=Python+%7C+SQL+%7C+PySpark;Spark+%7C+Airflow+%7C+dbt;Building+end-to-end+ETL%2FELT+pipelines;Turning+raw+data+into+reliable+data" alt="Core skills" />
 
-<img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=19&duration=3000&pause=1000&color=60A5FA&center=true&vCenter=true&width=750&lines=Python+%7C+SQL+%7C+PySpark;Apache+Spark+%7C+Apache+Airflow;Building+End-to-End+ELT+Pipelines;Data+Quality+%26+Pipeline+Observability;Turning+Raw+Data+Into+Reliable+Data" alt="Typing SVG" />
-
-<br/>
-
-<a href="https://github.com/velmurugan27s">
-  <img src="https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white" alt="GitHub"/>
-</a>
-<a href="https://linkedin.com/in/velmurugan-s">
-  <img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn"/>
-</a>
-<a href="mailto:velmurugan273s@gmail.com">
-  <img src="https://img.shields.io/badge/Email-6366F1?style=for-the-badge&logo=gmail&logoColor=white" alt="Email"/>
-</a>
-
-<br/><br/>
-
-<img src="https://komarev.com/ghpvc/?username=velmurugan27s&style=flat-square&color=6366F1&label=PROFILE+VIEWS" alt="Profile views"/>
+<p>
+<a href="https://www.linkedin.com/in/velmurugan-s-5702b8429/"><img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn" /></a>
+<a href="mailto:velmurugan273s@gmail.com"><img src="https://img.shields.io/badge/Email-6366F1?style=for-the-badge&logo=gmail&logoColor=white" alt="Email" /></a>
+<img src="https://komarev.com/ghpvc/?username=velmurugan27s&style=for-the-badge&color=312E81&label=PROFILE+VIEWS" alt="Profile views" />
+</p>
 
 </div>
 
----
+## 👨‍💻 About Me
 
-## `$ whoami` — About Me
+I'm a **2026 B.Tech Information Technology graduate** who builds end-to-end data platforms, with a focus on distributed processing, workflow orchestration and data quality.
 
-```python
-class Velmurugan:
-    def __init__(self):
-        self.name = "Velmurugan S"
-        self.role = "Aspiring Data Engineer"
-        self.education = "B.Tech - Information Technology"
-        self.graduation = "May 2026"
-        self.location = "India"
-
-        self.languages = ["Python", "SQL"]
-
-        self.data_stack = [
-            "Apache Spark",
-            "PySpark",
-            "Apache Airflow",
-            "dbt",
-            "Pandas"
-            "Microsoft Azure"
-        ]
-
-        self.databases = [
-            "PostgreSQL",
-            "MySQL"
-        ]
-
-        self.infrastructure = [
-            "Docker",
-            "Linux",
-            "Git",
-            "GitHub"
-        ]
-
-        self.observability = [
-            "Great Expectations",
-            "Prometheus",
-            "Grafana"
-        ]
-
-    def mission(self):
-        return "Build reliable, scalable and maintainable data platforms."
-
-
-me = Velmurugan()
-print(me.mission())
-```
-
-I'm an aspiring Data Engineer passionate about building end-to-end data pipelines, distributed data processing systems, and reliable data platforms.
-
-I enjoy transforming raw data into structured, analytics-ready datasets while focusing on data quality, workflow orchestration, and pipeline reliability.
-
-**Currently focused on:** Apache Spark, PySpark, Airflow, SQL optimization, and modern data engineering architecture.
-
----
+- 🔭 **Building:** an Azure data engineering platform
+- 🌱 **Sharpening:** PySpark, Spark internals, SQL optimization and lakehouse architecture
+- 🎯 **Open to:** Data Engineer, ETL Developer, Analytics Engineer and internship roles
+- 📍 **Based in:** India
 
 ## 🛠️ Tech Stack
 
-**Programming Languages**
+| Area | Tools |
+|:--|:--|
+| **Languages** | ![Python](https://img.shields.io/badge/Python-3776AB?style=flat-square&logo=python&logoColor=white) ![SQL](https://img.shields.io/badge/SQL-4479A1?style=flat-square&logo=postgresql&logoColor=white) |
+| **Processing** | ![Spark](https://img.shields.io/badge/Apache_Spark-E25A1C?style=flat-square&logo=apachespark&logoColor=white) ![PySpark](https://img.shields.io/badge/PySpark-E25A1C?style=flat-square&logo=apachespark&logoColor=white) ![Pandas](https://img.shields.io/badge/Pandas-150458?style=flat-square&logo=pandas&logoColor=white) |
+| **Orchestration & Modeling** | ![Airflow](https://img.shields.io/badge/Airflow-017CEE?style=flat-square&logo=apacheairflow&logoColor=white) ![dbt](https://img.shields.io/badge/dbt-FF694B?style=flat-square&logo=dbt&logoColor=white) |
+| **Azure** | ![ADF](https://img.shields.io/badge/Data_Factory-0078D4?style=flat-square) ![ADLS](https://img.shields.io/badge/ADLS_Gen2-0078D4?style=flat-square) ![Databricks](https://img.shields.io/badge/Databricks-FF3621?style=flat-square&logo=databricks&logoColor=white) ![Delta](https://img.shields.io/badge/Delta_Lake-00ADD8?style=flat-square) |
+| **Storage** | ![PostgreSQL](https://img.shields.io/badge/PostgreSQL-4169E1?style=flat-square&logo=postgresql&logoColor=white) ![MySQL](https://img.shields.io/badge/MySQL-4479A1?style=flat-square&logo=mysql&logoColor=white) ![Parquet](https://img.shields.io/badge/Parquet-50ABF1?style=flat-square) |
+| **DevOps** | ![Docker](https://img.shields.io/badge/Docker-2496ED?style=flat-square&logo=docker&logoColor=white) ![Linux](https://img.shields.io/badge/Linux-FCC624?style=flat-square&logo=linux&logoColor=black) ![Git](https://img.shields.io/badge/Git-F05032?style=flat-square&logo=git&logoColor=white) |
 
-<p>
-  <img src="https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white" alt="Python"/>
-  <img src="https://img.shields.io/badge/SQL-4479A1?style=for-the-badge&logo=postgresql&logoColor=white" alt="SQL"/>
-</p>
-
-**Data Engineering & Processing**
-
-<p>
-  <img src="https://img.shields.io/badge/Apache_Spark-E25A1C?style=for-the-badge&logo=apachespark&logoColor=white" alt="Apache Spark"/>
-  <img src="https://img.shields.io/badge/PySpark-FDEE21?style=for-the-badge&logo=apachespark&logoColor=black" alt="PySpark"/>
-  <img src="https://img.shields.io/badge/Apache_Airflow-017CEE?style=for-the-badge&logo=apacheairflow&logoColor=white" alt="Apache Airflow"/>
-  <img src="https://img.shields.io/badge/dbt-FF694B?style=for-the-badge&logo=dbt&logoColor=white" alt="dbt"/>
-  <img src="https://img.shields.io/badge/Pandas-150458?style=for-the-badge&logo=pandas&logoColor=white" alt="Pandas"/>
-</p>
-
-**Databases & Data Warehousing**
-
-<p>
-  <img src="https://img.shields.io/badge/PostgreSQL-4169E1?style=for-the-badge&logo=postgresql&logoColor=white" alt="PostgreSQL"/>
-  <img src="https://img.shields.io/badge/MySQL-4479A1?style=for-the-badge&logo=mysql&logoColor=white" alt="MySQL"/>
-</p>
-
-**DevOps & Tools**
-
-<p>
-  <img src="https://img.shields.io/badge/Docker-2496ED?style=for-the-badge&logo=docker&logoColor=white" alt="Docker"/>
-  <img src="https://img.shields.io/badge/Linux-FCC624?style=for-the-badge&logo=linux&logoColor=black" alt="Linux"/>
-  <img src="https://img.shields.io/badge/Git-F05032?style=for-the-badge&logo=git&logoColor=white" alt="Git"/>
-  <img src="https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white" alt="GitHub"/>
-  <img src="https://img.shields.io/badge/VS_Code-007ACC?style=for-the-badge&logo=visualstudiocode&logoColor=white" alt="VS Code"/>
-</p>
-
-**Monitoring & Data Quality**
-
-<p>
-  <img src="https://img.shields.io/badge/Great_Expectations-FFB400?style=for-the-badge&logoColor=black" alt="Great Expectations"/>
-  <img src="https://img.shields.io/badge/Prometheus-E6522C?style=for-the-badge&logo=prometheus&logoColor=white" alt="Prometheus"/>
-  <img src="https://img.shields.io/badge/Grafana-F46800?style=for-the-badge&logo=grafana&logoColor=white" alt="Grafana"/>
-</p>
-
----
-
-## 🚀 Featured Data Engineering Projects
+## 🚀 Featured Projects
 
 ### 🛒 E-Commerce ELT Data Platform
+`Python` `PySpark` `Airflow` `dbt` `PostgreSQL` `MinIO` `Docker`
 
-**Tech:** Python · PySpark · Apache Airflow · dbt · PostgreSQL · Docker
+An end-to-end ELT platform on the Brazilian Olist e-commerce dataset, using Medallion Architecture.
 
-An end-to-end ELT data platform built using the Brazilian Olist e-commerce dataset.
+| 📦 Records | 🗂️ Datasets | 🧱 dbt Models | ✅ dbt Tests |
+|:--:|:--:|:--:|:--:|
+| **1.28M+** | **9** | **16** | **25/25 passing** |
 
-- Data ingestion and processing.
-- Spark-based data transformations.
-- Airflow workflow orchestration.
-- dbt transformations and testing.
-- PostgreSQL data warehouse.
-- Medallion architecture.
+- Designed Bronze, Silver and Gold layers, orchestrated with Apache Airflow
+- Built idempotent ingestion using SHA-256 manifests
+- Cleansed and deduplicated data with PySpark
 
-### 🔍 Data Quality & Observability Platform
+[**View project →**]([https://github.com/velmurugan27s](https://github.com/velmurugan27s/ecommerce-elt-platform))
 
-**Tech:** Python · Apache Airflow · Great Expectations · PostgreSQL · Prometheus · Grafana
+### ☁️ Azure Data Engineering Platform &nbsp;🚧 *In Progress*
+`Data Factory` `ADLS Gen2` `Databricks` `PySpark` `Delta Lake` `Synapse`
 
-A configuration-driven platform for automated data validation and pipeline observability.
+```mermaid
+flowchart LR
+    A[Sources] -->|Data Factory| B[(Bronze)]
+    B -->|PySpark| C[(Silver)]
+    C -->|PySpark| D[(Gold)]
+    D -.->|exploring| E[Synapse]
+```
 
-- Seven data quality dimensions.
-- YAML-driven validation rules.
-- Parallel Airflow validation workflows.
-- Severity-based quality gates.
-- Historical validation results.
-- Prometheus metrics and Grafana dashboards.
+[**View project →**]([https://github.com/velmurugan27s](https://github.com/velmurugan27s/enterprise-azure-data-engineering-platform))
 
----
+### 🔍 Hybrid RAG Retrieval System
+`Python` `FastAPI` `React` `ChromaDB` `BM25` `Cross-Encoder`
 
-## 📚 What I'm Currently Working On
+- Combined semantic (ChromaDB) and keyword (BM25) search with cross-encoder reranking
+- Built a FastAPI backend with pytest coverage and a React frontend
 
-- Building end-to-end data engineering projects.
-- Improving PySpark and Apache Spark fundamentals.
-- Learning distributed data processing and Spark optimization.
-- Developing reliable ETL/ELT pipelines with Apache Airflow.
-- Practicing advanced SQL and database optimization.
-- Exploring data quality engineering and pipeline observability.
-- Learning cloud data engineering concepts.
+[**View project →**]([https://github.com/velmurugan27s](https://github.com/velmurugan27s/RAG-pipeline-with-Hybird-Search))
 
----
-
-## 📊 GitHub Statistics
+## 📊 GitHub Activity
 
 <div align="center">
 
-<img height="165" src="https://github-readme-stats.vercel.app/api?username=velmurugan27s&show_icons=true&theme=tokyonight&hide_border=true" alt="GitHub statistics"/>
-
-<img height="165" src="https://github-readme-stats.vercel.app/api/top-langs/?username=velmurugan27s&layout=compact&theme=tokyonight&hide_border=true" alt="Top languages"/>
-
-<br/>
-
-<img src="https://streak-stats.demolab.com?user=velmurugan27s&theme=tokyonight&hide_border=true" alt="GitHub streak"/>
-
-<br/>
-
-<img width="100%" src="https://github-readme-activity-graph.vercel.app/graph?username=velmurugan27s&theme=tokyo-night&hide_border=true" alt="GitHub activity graph"/>
+<img height="165" src="https://github-readme-stats.vercel.app/api?username=velmurugan27s&show_icons=true&theme=tokyonight&hide_border=true" alt="GitHub statistics" />
+<img height="165" src="https://streak-stats.demolab.com?user=velmurugan27s&theme=tokyonight&hide_border=true" alt="GitHub streak" />
 
 </div>
-
----
 
 ## 🎓 Education
 
-**Bachelor of Technology – Information Technology**
-
-KLN College of Engineering, Tamil Nadu, India
-
-Graduated: May 2026
-
----
-
-## 🎯 Career Interests
-
-- Data Engineer
-- Junior Data Engineer
-- Data Engineering Intern
-- ETL Developer
-- Analytics Engineer
-
----
+**B.Tech, Information Technology** · K.L.N. College of Engineering, Tamil Nadu · 2022 – 2026
 
 ## 🤝 Let's Connect
 
-I'm interested in connecting with Data Engineers, developers, and professionals working on data platforms, distributed systems, and modern data infrastructure.
+I'm always glad to talk about data platforms, distributed systems and entry-level opportunities. Reach me on [LinkedIn](https://www.linkedin.com/in/velmurugan-s-5702b8429/) or by [email](mailto:velmurugan273s@gmail.com).
 
-<p align="center">
-  <a href="https://linkedin.com/in/velmurugan-s">
-    <img src="https://img.shields.io/badge/Connect_on_LinkedIn-0077B5?style=for-the-badge&logo=linkedin&logoColor=white" alt="Connect on LinkedIn"/>
-  </a>
-  <a href="mailto:velmurugan273s@gmail.com">
-    <img src="https://img.shields.io/badge/Email_Me-D14836?style=for-the-badge&logo=gmail&logoColor=white" alt="Email me"/>
-  </a>
-</p>
-
-<div align="center">
-  <img width="100%" src="https://capsule-render.vercel.app/api?type=waving&color=gradient&customColorList=6,11,20&height=120&section=footer" alt="Footer banner"/>
-</div>
+<img width="100%" src="https://capsule-render.vercel.app/api?type=waving&color=0:0B1020,50:312E81,100:2563EB&height=120&section=footer" alt="" />
